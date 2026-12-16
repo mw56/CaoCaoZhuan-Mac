@@ -1,0 +1,16 @@
+# Public sources only. Keep all imports, saves, logs and build outputs private.
+*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/README.en.md
+!/README.ja.md
+!/Info.plist
+!/build.sh
+!/Sources/
+!/Sources/Launcher.swift
+!/Sources/main.swift
+!/Tools/
+!/Tools/Icon.swift
+!/Tests/
+!/Tests/main.swift
